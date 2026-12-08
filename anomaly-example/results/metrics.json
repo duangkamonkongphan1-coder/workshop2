@@ -1,0 +1,21 @@
+{
+  "auroc": 1.0,
+  "threshold": 0.009082188829779625,
+  "detect_rate_per_defect": {
+    "scratch": 1.0,
+    "dent": 1.0,
+    "crack": 1.0,
+    "chip": 1.0
+  },
+  "false_alarm_rate_good": 0.01,
+  "confusion_matrix [[good->good, good->bad],[bad->good, bad->bad]]": [
+    [
+      198,
+      2
+    ],
+    [
+      0,
+      200
+    ]
+  ]
+}
